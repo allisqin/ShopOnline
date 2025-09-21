@@ -1,0 +1,152 @@
+.banner {
+   color: #fff;
+   margin-bottom: 60px;
+}
+
+.banner__wrapper {
+   /* display: grid; */
+   height: 480px;
+   padding: 145px 0 40px 112px;
+   border-radius: 20px;
+   background: url("../images/banner.png") center center / cover no-repeat;
+}
+
+.banner__title {
+
+   font-size: 70px;
+   font-weight: 700;
+   line-height: 129.99999523162842%;
+   margin-bottom: 100px;
+}
+
+.banner__timer {
+   width: 473px;
+   margin: 0 auto;
+   text-align: center;
+}
+
+.banner__timer-text {
+   text-align: center;
+   font-size: 16px;
+   font-weight: 700;
+   line-height: 129.99999523162842%;
+}
+
+.banner__timer-times {
+   display: grid;
+   grid-template-columns: 96px 124px 193px;
+   column-gap: 30px;
+}
+
+.banner__timer-time {
+   font-size: 60px;
+   font-weight: 700;
+   line-height: 129.99999523162842%;
+}
+
+.banner__timer-time span {
+   font-size: 32px;
+}
+
+@media (max-width: 1024px) {
+   .banner__wrapper {
+      height: 314px;
+      padding: 80px 0 36px 80px;
+   }
+
+   .banner__title {
+      width: 226px;
+      font-size: 40px;
+      margin-bottom: 11px;
+   }
+
+   .banner__timer {
+      width: 314px;
+   }
+
+   .banner__timer-times {
+      grid-template-columns: 65px 82px 127px;
+      column-gap: 20px;
+   }
+
+   .banner__timer-time {
+      font-size: 40px;
+   }
+
+   .banner__timer-time span {
+      font-size: 20px;
+   }
+}
+
+
+@media (max-width: 768px) {
+   .banner__wrapper {
+      height: 280px;
+      padding: 64px 0 30px 0px;
+   }
+
+   .banner__title {
+      width: 100%;
+      padding-left: 80px;
+      font-size: 30px;
+      margin-bottom: 82px;
+   }
+
+   .banner__timer {
+      width: 229px;
+   }
+
+   .banner__timer-times {
+      grid-template-columns: 49px 63px 97px;
+      column-gap: 10px;
+   }
+
+   .banner__timer-text {
+      font-size: 12px;
+   }
+
+   .banner__timer-time {
+      font-size: 30px;
+   }
+
+   .banner__timer-time span {
+      font-size: 16px;
+   }
+}
+
+@media (max-width: 320px) {
+   .banner__wrapper {
+      height: 340px;
+      padding: 50px 0 30px 0;
+   }
+
+   .banner__title {
+      padding-left: 0;
+      text-align: center;
+      font-size: 22px;
+      margin-bottom: 189px;
+   }
+
+   .banner__timer {
+      width: 167px;
+   }
+
+   .banner__timer-text {
+      font-size: 8px;
+   }
+
+   .banner__timer-time {
+      font-size: 20px;
+   }
+
+   .banner__timer-time span {
+      font-size: 12px;
+   }
+
+   .banner__timer-times {
+      grid-template-columns: 35px 46px 70px;
+      column-gap: 8px;
+   }
+}
+
+
